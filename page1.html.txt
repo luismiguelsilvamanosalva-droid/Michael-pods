@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AirPods Pro 2 Calidad 1.1 | Bogotá</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 25px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 25px;
+    }
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      color: #000;
+      margin: 10px 0 20px 0;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      background-color: #1e1e1e;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px;
+      text-decoration: none;
+      font-size: 16px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .box {
+      background-color: #f7f7f7;
+      padding: 15px;
+      border-radius: 4px;
+      margin: 15px 0;
+      font-size: 14px;
+    }
+    .small {
+      font-size: 12px;
+      color: #555;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>AirPods Pro 2 – Calidad 1.1</h1>
+  <p>Audífonos inalámbricos con cancelación de ruido activa</p>
+
+  <div class="price">Precio: $90.000 COP</div>
+
+  <a class="btn" href="https://wa.me/573105594024?text=Hola,%20estoy%20interesado%20en%20los%20AirPods%20Pro%202%20calidad%201.1">
+    Contactar por WhatsApp
+  </a>
+
+  <h2>Características principales</h2>
+  <ul>
+    <li>Cancelación de ruido activa</li>
+    <li>Modo ambiente</li>
+    <li>Controles táctiles</li>
+    <li>Ventana emergente en iPhone</li>
+    <li>Estuche con carga inalámbrica</li>
+    <li>Buena calidad de sonido y micrófono</li>
+  </ul>
+
+  <div class="box">
+    <strong>Información importante</strong><br>
+    Este producto corresponde a <b>calidad 1.1 (réplica)</b>.  
+    No es un producto original Apple.  
+    Ofrece una experiencia muy similar para uso diario.
+  </div>
+
+  <h2>Entrega y pago</h2>
+  <p>
+    📍 Entregas en Bogotá<br>
+    ⏱️ Entrega el mismo día (según zona)<br>
+    💳 Pago por Nequi, Daviplata o efectivo<br>
+    👀 Revisión del producto en el momento de la entrega
+  </p>
+
+  <h2>Preguntas frecuentes</h2>
+
+  <div class="box">
+    <strong>¿Son originales?</strong><br>
+    No. Son audífonos calidad 1.1 (réplica).
+  </div>
+
+  <div class="box">
+    <strong>¿La cancelación de ruido funciona?</strong><br>
+    Sí. Incluye cancelación activa y modo ambiente.
+  </div>
+
+  <div class="box">
+    <strong>¿Duración de la batería?</strong><br>
+    Aproximadamente 4 a 5 horas continuas, con recargas desde el estuche.
+  </div>
+
+  <div class="box">
+    <strong>¿Se pueden probar?</strong><br>
+    Sí, se revisan en el momento de la entrega.
+  </div>
+
+  <a class="btn" href="https://wa.me/573105594024?text=Hola,%20quiero%20coordinar%20la%20entrega%20de%20los%20AirPods%20Pro%202">
+    Coordinar entrega
+  </a>
+
+  <p class="small">
+    Producto réplica calidad 1.1.  
+    No somos distribuidores oficiales de Apple.
+  </p>
+
+</div>
+
+</body>
+</html>
